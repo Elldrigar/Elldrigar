@@ -1,0 +1,14 @@
+{
+  "name": "logo-3d",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node render.mjs"
+  },
+  "devDependencies": {
+    "gifenc": "^1.0.3",
+    "playwright": "^1.49.0",
+    "pngjs": "^7.0.0",
+    "three": "^0.170.0"
+  }
+}

@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:ff00c8&height=200&section=header&text=Ptakusoft&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Artur%20Gawron&descAlignY=58&descSize=24" alt="Header" width="100%" />
 
 <a href="https://gawron.me">
-  <img src="https://gawron.me/gawronLogo.png" alt="Logo" width="100" />
+  <img src="https://raw.githubusercontent.com/Elldrigar/Elldrigar/master/assets/logo-3d.gif" alt="Animated 3D logo" width="320" />
 </a>
 
 <br />

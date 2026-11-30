@@ -91,12 +91,8 @@
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=Elldrigar&count_private=true&show_icons=true&theme=synthwave&hide_border=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Elldrigar&layout=compact&theme=synthwave&hide_border=true" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com/?user=Elldrigar&theme=synthwave&hide_border=true" alt="Streak stats" />
-
-<img src="https://ghchart.rshah.org/ff00c8/Elldrigar" alt="Contribution chart" width="100%" />
+<img src="https://raw.githubusercontent.com/Elldrigar/Elldrigar/master/assets/metrics-overview.svg" alt="GitHub overview" width="400" />
+<img src="https://raw.githubusercontent.com/Elldrigar/Elldrigar/master/assets/metrics-calendar.svg" alt="Contributions calendar and commit streak" width="400" />
 
 </div>
 

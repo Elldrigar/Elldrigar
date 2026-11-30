@@ -75,18 +75,6 @@
 
 </div>
 
-## 📌 Featured projects
-
-<div align="center">
-
-[![playwright-rooks-nest](https://github-readme-stats.vercel.app/api/pin/?username=Elldrigar&repo=playwright-rooks-nest&theme=synthwave&hide_border=true)](https://github.com/Elldrigar/playwright-rooks-nest)
-[![GemCatcher](https://github-readme-stats.vercel.app/api/pin/?username=Elldrigar&repo=GemCatcher&theme=synthwave&hide_border=true)](https://github.com/Elldrigar/GemCatcher)
-
-[![na-regale](https://github-readme-stats.vercel.app/api/pin/?username=Elldrigar&repo=na-regale&theme=synthwave&hide_border=true)](https://github.com/Elldrigar/na-regale)
-[![megak-rest-api](https://github-readme-stats.vercel.app/api/pin/?username=Elldrigar&repo=megak-rest-api&theme=synthwave&hide_border=true)](https://github.com/Elldrigar/megak-rest-api)
-
-</div>
-
 ## 📊 GitHub stats
 
 <div align="center">
